@@ -4,7 +4,7 @@ pipeline {
     environment {
         AWS_REGION = 'ap-south-1'
         ECR_REPO = 'bookstore'
-        ECR_URI = "123456789012.dkr.ecr.${AWS_REGION}.amazonaws.com/${ECR_REPO}"
+        ECR_URI = "12345678901233.dkr.ecr.${AWS_REGION}.amazonaws.com/${ECR_REPO}"
         AWS_CREDENTIALS = credentials('aws-jenkins') // add your AWS creds in Jenkins
     }
 
